@@ -1,6 +1,3 @@
-# Example Screens
-
-
 ### No Effects
 ![No Effects](https://github.com/ddionisio/MateImageEffects/blob/master/SampleScreens/base.png?raw=true)
 Here's a screenshot with no effects for comparison.
